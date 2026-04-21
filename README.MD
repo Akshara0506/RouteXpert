@@ -1,4 +1,4 @@
-# 📦 RouteXpert — Last-Mile Logistics Intelligence
+# 📦 RouteXpert — Multi-Strategy Algorithmic Framework for Smart Delivery Route Optimization
 
 > **Multi-City Delivery Route Dataset** · India  
 > A structured, real-world-style dataset capturing last-mile delivery parameters across major Indian cities — designed for route optimization, vehicle routing problem (VRP) research, time-window scheduling, priority-based dispatching, and geospatial analytics.
